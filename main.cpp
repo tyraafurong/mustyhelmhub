@@ -38,20 +38,41 @@ void is_prime() {
     (void)prime;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
 extern "C" int calm_haven();
-extern "C" void quiet_delta();
-extern "C" void lunar_thorn();
-extern "C" void hidden_summit();
-extern "C" void quiet_cove();
+extern "C" void placid_cove();
+extern "C" void hidden_crescent();
+extern "C" void cedar_delta();
+extern "C" void placid_marble();
 
 int main() {
     parity_count();
     vector_max();
     average_values();
     is_prime();
-    quiet_delta();
-    lunar_thorn();
-    hidden_summit();
-    quiet_cove();
+    divisor_count();
+    greatest_divisor();
+    placid_cove();
+    hidden_crescent();
+    cedar_delta();
+    placid_marble();
     return calm_haven();
 }
